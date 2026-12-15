@@ -93,9 +93,9 @@ def analyze_correlations(df: pd.DataFrame, top_n: int = 30) -> dict[str, Any]:
     normal_mean_corr = _mean_off_diag(normal_days.corr(min_periods=60))
 
     # Hierarchical clustering using Ward linkage on correlation distance sqrt(2 * (1 - r))
-    clean_corr = pearson_mat.fillna(0.0).clip(-1.0, 1.0)
-    np.fill_diagonal(clean_corr.values, 1.0)
-    dist_mat = np.sqrt(np.maximum(0.0, 2.0 * (1.0 - clean_corr.values)))
+    corr_arr = pearson_mat.fillna(0.0).clip(-1.0, 1.0).to_numpy(dtype=float, copy=True)
+    np.fill_diagonal(corr_arr, 1.0)
+    dist_mat = np.sqrt(np.maximum(0.0, 2.0 * (1.0 - corr_arr)))
     np.fill_diagonal(dist_mat, 0.0)
     condensed = squareform(dist_mat, checks=False)
     Z = linkage(condensed, method="ward")
