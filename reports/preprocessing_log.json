@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-12-15T00:49:07.513241+00:00",
+  "initial_rows": 201115,
+  "steps": [
+    {
+      "step": "select_core_columns",
+      "columns_kept": [
+        "symbol",
+        "date",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume",
+        "turnover"
+      ],
+      "reason": "Drop precomputed technical indicators to eliminate non-causal leakage; recompute causally in src/features/.",
+      "rows_after": 201115
+    },
+    {
+      "step": "parse_dates_and_symbols",
+      "invalid_dates_dropped": 0,
+      "rows_after": 201115
+    },
+    {
+      "step": "deduplicate_symbol_date",
+      "duplicates_removed": 0,
+      "rows_after": 201115
+    },
+    {
+      "step": "drop_invalid_close_prices",
+      "rows_dropped": 1,
+      "rows_after": 201114
+    },
+    {
+      "step": "causal_same_row_ohl_repair",
+      "open_repaired_count": 20,
+      "high_repaired_count": 9,
+      "low_repaired_count": 9,
+      "rows_after": 201114
+    },
+    {
+      "step": "flag_anomalies_and_compute_returns",
+      "ohlc_violation_flagged": 15694,
+      "zero_volume_flagged": 4,
+      "extreme_return_flagged": 287,
+      "rows_after": 201114
+    }
+  ],
+  "final_rows": 201114,
+  "num_companies": 100,
+  "date_min": "2012-01-01",
+  "date_max": "2025-09-21"
+}
