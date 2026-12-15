@@ -6,7 +6,7 @@ data/interim/*
 data/processed/*
 !data/processed/.gitkeep
 
-# Trained model binaries
+# Trained model binaries & SHAP parquet samples
 models/*.joblib
 models/*.pkl
 models/*.bin
@@ -14,6 +14,7 @@ models/*.json
 models/classification/*
 models/regression/*
 !models/.gitkeep
+reports/shap/*.parquet
 
 # Python environments & caches
 .venv/
