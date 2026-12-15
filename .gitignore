@@ -5,6 +5,9 @@ GEMINI.md
 .agent/
 .cursor/
 
+# Streamlit local configuration
+.streamlit/
+
 # Raw, interim, and processed data (keep .gitkeep only)
 data/raw/*
 !data/raw/.gitkeep
