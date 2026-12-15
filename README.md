@@ -80,6 +80,7 @@ python -m src.run_pipeline
 ```bash
 streamlit run dashboard/app.py
 ```
+Once started, open `http://localhost:8501` in your browser to explore all 6 research modules.
 
 ### 4. Run Automated Tests
 ```bash
