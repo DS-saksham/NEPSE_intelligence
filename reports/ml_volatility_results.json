@@ -1,0 +1,407 @@
+{
+  "experiment": "Experiment B: Five-Session Realized Volatility Forecasting",
+  "generated_at_utc": "2026-12-15T01:03:50.293811+00:00",
+  "random_seed": 42,
+  "target_definition": "Sample standard deviation of next 5 daily returns: std(R_{t+1}..R_{t+5})",
+  "feature_columns": [
+    "daily_return",
+    "log_return",
+    "hl_pct_range",
+    "oc_pct_change",
+    "ret_lag_1",
+    "ret_lag_2",
+    "ret_lag_3",
+    "ret_lag_5",
+    "ret_lag_10",
+    "rolling_ret_5d",
+    "rolling_ret_10d",
+    "rolling_ret_20d",
+    "rolling_vol_5d",
+    "rolling_vol_20d",
+    "rolling_vol_60d",
+    "vol_ratio_5_20",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "close_to_sma_20",
+    "sma_5_to_20",
+    "close_to_ema_12",
+    "atr_14_pct",
+    "bb_width",
+    "bb_pos",
+    "obv_pct_change_5d",
+    "log_volume",
+    "volume_pct_change",
+    "relative_volume_20d",
+    "price_volume_interaction"
+  ],
+  "split_summary": {
+    "train_rows": 113094,
+    "val_rows": 36481,
+    "test_rows": 44237,
+    "train_period": "2012-04-08 to 2021-09-16",
+    "val_period": "2021-09-27 to 2023-08-22",
+    "test_period": "2023-08-30 to 2025-09-03",
+    "embargo_sessions": 5
+  },
+  "selected_best_model_by_val_rmse": "XGBoost",
+  "validation_metrics": {
+    "Historical Volatility Baseline (20d)": {
+      "n_samples": 36481,
+      "mae": 0.010623,
+      "rmse": 0.01457,
+      "r2": -0.145,
+      "mean_actual": 0.022147,
+      "mean_predicted": 0.024552
+    },
+    "Linear Regression (Ridge)": {
+      "n_samples": 36481,
+      "mae": 0.008964,
+      "rmse": 0.012314,
+      "r2": 0.1821,
+      "mean_actual": 0.022147,
+      "mean_predicted": 0.022671
+    },
+    "Random Forest": {
+      "n_samples": 36481,
+      "mae": 0.008929,
+      "rmse": 0.012172,
+      "r2": 0.2008,
+      "mean_actual": 0.022147,
+      "mean_predicted": 0.022953
+    },
+    "XGBoost": {
+      "n_samples": 36481,
+      "mae": 0.008794,
+      "rmse": 0.012091,
+      "r2": 0.2115,
+      "mean_actual": 0.022147,
+      "mean_predicted": 0.02276
+    },
+    "LightGBM": {
+      "n_samples": 36481,
+      "mae": 0.0088,
+      "rmse": 0.012096,
+      "r2": 0.2108,
+      "mean_actual": 0.022147,
+      "mean_predicted": 0.022753
+    }
+  },
+  "test_metrics": {
+    "Historical Volatility Baseline (20d)": {
+      "n_samples": 44237,
+      "mae": 0.010087,
+      "rmse": 0.014226,
+      "r2": -0.0257,
+      "mean_actual": 0.019418,
+      "mean_predicted": 0.021439
+    },
+    "Linear Regression (Ridge)": {
+      "n_samples": 44237,
+      "mae": 0.00905,
+      "rmse": 0.012355,
+      "r2": 0.2264,
+      "mean_actual": 0.019418,
+      "mean_predicted": 0.02112
+    },
+    "Random Forest": {
+      "n_samples": 44237,
+      "mae": 0.008984,
+      "rmse": 0.012314,
+      "r2": 0.2314,
+      "mean_actual": 0.019418,
+      "mean_predicted": 0.02114
+    },
+    "XGBoost": {
+      "n_samples": 44237,
+      "mae": 0.00884,
+      "rmse": 0.012235,
+      "r2": 0.2413,
+      "mean_actual": 0.019418,
+      "mean_predicted": 0.020929
+    },
+    "LightGBM": {
+      "n_samples": 44237,
+      "mae": 0.008823,
+      "rmse": 0.012231,
+      "r2": 0.2418,
+      "mean_actual": 0.019418,
+      "mean_predicted": 0.020922
+    }
+  },
+  "walk_forward_validation": [
+    {
+      "fold_id": 1,
+      "train_period": "2012-04-08 to 2017-08-15",
+      "test_period": "2017-08-23 to 2019-03-21",
+      "train_rows": 49765,
+      "test_rows": 22901,
+      "models": {
+        "Historical Volatility Baseline (20d)": {
+          "n_samples": 22901,
+          "mae": 0.010543,
+          "rmse": 0.017211,
+          "r2": -0.3813,
+          "mean_actual": 0.018393,
+          "mean_predicted": 0.02041
+        },
+        "Linear Regression (Ridge)": {
+          "n_samples": 22901,
+          "mae": 0.009471,
+          "rmse": 0.014289,
+          "r2": 0.0478,
+          "mean_actual": 0.018393,
+          "mean_predicted": 0.02123
+        },
+        "LightGBM": {
+          "n_samples": 22901,
+          "mae": 0.009092,
+          "rmse": 0.014022,
+          "r2": 0.0831,
+          "mean_actual": 0.018393,
+          "mean_predicted": 0.020466
+        },
+        "XGBoost": {
+          "n_samples": 22901,
+          "mae": 0.009097,
+          "rmse": 0.014038,
+          "r2": 0.0811,
+          "mean_actual": 0.018393,
+          "mean_predicted": 0.02051
+        }
+      }
+    },
+    {
+      "fold_id": 2,
+      "train_period": "2012-04-08 to 2019-03-13",
+      "test_period": "2019-03-24 to 2020-12-24",
+      "train_rows": 72627,
+      "test_rows": 26423,
+      "models": {
+        "Historical Volatility Baseline (20d)": {
+          "n_samples": 26423,
+          "mae": 0.011618,
+          "rmse": 0.016218,
+          "r2": 0.0174,
+          "mean_actual": 0.022415,
+          "mean_predicted": 0.023883
+        },
+        "Linear Regression (Ridge)": {
+          "n_samples": 26423,
+          "mae": 0.010323,
+          "rmse": 0.01446,
+          "r2": 0.2189,
+          "mean_actual": 0.022415,
+          "mean_predicted": 0.021887
+        },
+        "LightGBM": {
+          "n_samples": 26423,
+          "mae": 0.010175,
+          "rmse": 0.014288,
+          "r2": 0.2374,
+          "mean_actual": 0.022415,
+          "mean_predicted": 0.021983
+        },
+        "XGBoost": {
+          "n_samples": 26423,
+          "mae": 0.010165,
+          "rmse": 0.014273,
+          "r2": 0.239,
+          "mean_actual": 0.022415,
+          "mean_predicted": 0.022054
+        }
+      }
+    },
+    {
+      "fold_id": 3,
+      "train_period": "2012-04-08 to 2020-12-17",
+      "test_period": "2020-12-27 to 2022-07-05",
+      "train_rows": 99008,
+      "test_rows": 28601,
+      "models": {
+        "Historical Volatility Baseline (20d)": {
+          "n_samples": 28601,
+          "mae": 0.012154,
+          "rmse": 0.016533,
+          "r2": -0.0065,
+          "mean_actual": 0.025834,
+          "mean_predicted": 0.02802
+        },
+        "Linear Regression (Ridge)": {
+          "n_samples": 28601,
+          "mae": 0.010366,
+          "rmse": 0.014553,
+          "r2": 0.2202,
+          "mean_actual": 0.025834,
+          "mean_predicted": 0.023802
+        },
+        "LightGBM": {
+          "n_samples": 28601,
+          "mae": 0.010383,
+          "rmse": 0.01436,
+          "r2": 0.2408,
+          "mean_actual": 0.025834,
+          "mean_predicted": 0.02516
+        },
+        "XGBoost": {
+          "n_samples": 28601,
+          "mae": 0.010255,
+          "rmse": 0.014214,
+          "r2": 0.2561,
+          "mean_actual": 0.025834,
+          "mean_predicted": 0.025002
+        }
+      }
+    },
+    {
+      "fold_id": 4,
+      "train_period": "2012-04-08 to 2022-06-29",
+      "test_period": "2022-07-06 to 2024-02-05",
+      "train_rows": 127594,
+      "test_rows": 30782,
+      "models": {
+        "Historical Volatility Baseline (20d)": {
+          "n_samples": 30782,
+          "mae": 0.009994,
+          "rmse": 0.013558,
+          "r2": -0.1743,
+          "mean_actual": 0.020125,
+          "mean_predicted": 0.022418
+        },
+        "Linear Regression (Ridge)": {
+          "n_samples": 30782,
+          "mae": 0.008874,
+          "rmse": 0.011736,
+          "r2": 0.1201,
+          "mean_actual": 0.020125,
+          "mean_predicted": 0.022061
+        },
+        "LightGBM": {
+          "n_samples": 30782,
+          "mae": 0.00866,
+          "rmse": 0.011649,
+          "r2": 0.133,
+          "mean_actual": 0.020125,
+          "mean_predicted": 0.021347
+        },
+        "XGBoost": {
+          "n_samples": 30782,
+          "mae": 0.008682,
+          "rmse": 0.011667,
+          "r2": 0.1303,
+          "mean_actual": 0.020125,
+          "mean_predicted": 0.021397
+        }
+      }
+    },
+    {
+      "fold_id": 5,
+      "train_period": "2012-04-08 to 2024-01-29",
+      "test_period": "2024-02-06 to 2025-09-03",
+      "train_rows": 158296,
+      "test_rows": 35861,
+      "models": {
+        "Historical Volatility Baseline (20d)": {
+          "n_samples": 35861,
+          "mae": 0.010072,
+          "rmse": 0.014374,
+          "r2": -0.0201,
+          "mean_actual": 0.019199,
+          "mean_predicted": 0.021284
+        },
+        "Linear Regression (Ridge)": {
+          "n_samples": 35861,
+          "mae": 0.008994,
+          "rmse": 0.012393,
+          "r2": 0.2417,
+          "mean_actual": 0.019199,
+          "mean_predicted": 0.020947
+        },
+        "LightGBM": {
+          "n_samples": 35861,
+          "mae": 0.008653,
+          "rmse": 0.012174,
+          "r2": 0.2682,
+          "mean_actual": 0.019199,
+          "mean_predicted": 0.020675
+        },
+        "XGBoost": {
+          "n_samples": 35861,
+          "mae": 0.008668,
+          "rmse": 0.012182,
+          "r2": 0.2673,
+          "mean_actual": 0.019199,
+          "mean_predicted": 0.020695
+        }
+      }
+    }
+  ],
+  "best_model_by_market_regime_test": [
+    {
+      "regime": "Bear / High-Vol",
+      "n_samples": 3479,
+      "mae": 0.008485,
+      "rmse": 0.01184,
+      "r2": 0.2723,
+      "mean_actual": 0.019553,
+      "mean_predicted": 0.020448
+    },
+    {
+      "regime": "Bear / Low-Vol",
+      "n_samples": 13056,
+      "mae": 0.008257,
+      "rmse": 0.011788,
+      "r2": 0.1885,
+      "mean_actual": 0.017646,
+      "mean_predicted": 0.018786
+    },
+    {
+      "regime": "Bull / High-Vol",
+      "n_samples": 12356,
+      "mae": 0.009201,
+      "rmse": 0.012458,
+      "r2": 0.2341,
+      "mean_actual": 0.02189,
+      "mean_predicted": 0.024258
+    },
+    {
+      "regime": "Bull / Low-Vol",
+      "n_samples": 15346,
+      "mae": 0.009124,
+      "rmse": 0.012511,
+      "r2": 0.2489,
+      "mean_actual": 0.018904,
+      "mean_predicted": 0.02018
+    }
+  ],
+  "best_model_by_volatility_regime_test": [
+    {
+      "regime": "High Volatility",
+      "n_samples": 9656,
+      "mae": 0.011575,
+      "rmse": 0.015166,
+      "r2": 0.195,
+      "mean_actual": 0.028061,
+      "mean_predicted": 0.029807
+    },
+    {
+      "regime": "Low Volatility",
+      "n_samples": 19165,
+      "mae": 0.00743,
+      "rmse": 0.010871,
+      "r2": 0.062,
+      "mean_actual": 0.014613,
+      "mean_predicted": 0.015695
+    },
+    {
+      "regime": "Medium Volatility",
+      "n_samples": 15416,
+      "mae": 0.008878,
+      "rmse": 0.01177,
+      "r2": 0.1048,
+      "mean_actual": 0.019977,
+      "mean_predicted": 0.021874
+    }
+  ]
+}

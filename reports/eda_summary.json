@@ -1,0 +1,1081 @@
+{
+  "generated_at_utc": "2026-12-15T00:57:19.055859+00:00",
+  "returns": {
+    "overall_pooled_simple_return": {
+      "n_observations": 201014,
+      "mean": 0.0007578822692293979,
+      "median": -0.00038233720518893177,
+      "std": 0.028221422103188353,
+      "skewness": 0.6807268178971061,
+      "excess_kurtosis": 106.9375812630917,
+      "positive_pct": 43.35170684628931,
+      "negative_pct": 50.32087317301283,
+      "zero_pct": 6.3274199806978615,
+      "p01": -0.06666666666666665,
+      "p05": -0.03555555555555556,
+      "p95": 0.047947651306870315,
+      "p99": 0.09749303621169925
+    },
+    "overall_pooled_log_return": {
+      "mean": 0.00035413735533049433,
+      "median": -0.000382410314910277,
+      "std": 0.028624850699239947,
+      "skewness": -2.0522708608424347,
+      "excess_kurtosis": 70.32360329890338,
+      "mean_abs_diff_vs_simple": 0.00040374491389890354
+    },
+    "equal_weighted_proxy_summary": {
+      "label": "Custom Equal-Weighted Proxy (Mean Daily Return of Active Stocks, Base=100)",
+      "sessions": 3139,
+      "start_date": "2012-01-02",
+      "end_date": "2025-09-21",
+      "mean_daily_return": 0.0009103718829684207,
+      "std_daily_return": 0.015415599834716924,
+      "final_index_level": 1200.4095233717696,
+      "simultaneous_gain_days_ge_75pct": 422,
+      "simultaneous_loss_days_le_25pct": 846
+    },
+    "top_10_cumulative_return": [
+      {
+        "symbol": "HDL",
+        "sessions": 1981,
+        "mean_daily_return": 0.0018909154867972893,
+        "median_daily_return": -0.0007369196757552876,
+        "std_daily_return": 0.03369865596716363,
+        "skewness": -1.2256135786476525,
+        "excess_kurtosis": 18.977761169859352,
+        "positive_pct": 46.441191317516406,
+        "negative_pct": 50.8329126703685,
+        "zero_pct": 2.7258960121150935,
+        "max_pos_streak": 17,
+        "max_neg_streak": 12,
+        "cumulative_return": 12.111111111111075,
+        "min_daily_return": -0.3714701601164483,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "TRH",
+        "sessions": 2650,
+        "mean_daily_return": 0.0012872236013031259,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.028070816212983553,
+        "skewness": 0.749163325390902,
+        "excess_kurtosis": 2.2834555503234624,
+        "positive_pct": 42.64150943396226,
+        "negative_pct": 48.490566037735846,
+        "zero_pct": 8.867924528301886,
+        "max_pos_streak": 8,
+        "max_neg_streak": 11,
+        "cumulative_return": 9.809638554216827,
+        "min_daily_return": -0.09999999999999998,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "BNT",
+        "sessions": 1725,
+        "mean_daily_return": 0.0018134036465584015,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.029608607346589832,
+        "skewness": 0.643127873474708,
+        "excess_kurtosis": 2.4675746372351526,
+        "positive_pct": 46.20289855072463,
+        "negative_pct": 48.98550724637681,
+        "zero_pct": 4.811594202898551,
+        "max_pos_streak": 22,
+        "max_neg_streak": 7,
+        "cumulative_return": 9.806149312377212,
+        "min_daily_return": -0.0999857163262391,
+        "max_daily_return": 0.11396743787489294
+      },
+      {
+        "symbol": "BNL",
+        "sessions": 304,
+        "mean_daily_return": 0.00825194114916487,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.04251694336984526,
+        "skewness": 0.5695947691946779,
+        "excess_kurtosis": 0.5771555188910189,
+        "positive_pct": 48.35526315789473,
+        "negative_pct": 47.368421052631575,
+        "zero_pct": 4.276315789473684,
+        "max_pos_streak": 21,
+        "max_neg_streak": 9,
+        "cumulative_return": 8.321745562130182,
+        "min_daily_return": -0.09999948804849201,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "OHL",
+        "sessions": 2882,
+        "mean_daily_return": 0.001146355357888511,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.027886098831737843,
+        "skewness": 0.03646435267826736,
+        "excess_kurtosis": 4.415594961424951,
+        "positive_pct": 44.864677307425396,
+        "negative_pct": 48.924358084663425,
+        "zero_pct": 6.210964607911173,
+        "max_pos_streak": 12,
+        "max_neg_streak": 9,
+        "cumulative_return": 7.860759493670875,
+        "min_daily_return": -0.20136986301369864,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "UNL",
+        "sessions": 1760,
+        "mean_daily_return": 0.0014139364457727607,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.022785525221295806,
+        "skewness": 0.5677474714560637,
+        "excess_kurtosis": 3.4750749216541,
+        "positive_pct": 45.28409090909091,
+        "negative_pct": 43.23863636363636,
+        "zero_pct": 11.477272727272728,
+        "max_pos_streak": 10,
+        "max_neg_streak": 6,
+        "cumulative_return": 6.649284552845546,
+        "min_daily_return": -0.09999999999999998,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "KDL",
+        "sessions": 575,
+        "mean_daily_return": 0.0038005674333439514,
+        "median_daily_return": -0.0009158271584380762,
+        "std_daily_return": 0.030599818571786622,
+        "skewness": 1.3607975424438963,
+        "excess_kurtosis": 2.7347548262222006,
+        "positive_pct": 47.47826086956522,
+        "negative_pct": 50.95652173913044,
+        "zero_pct": 1.565217391304348,
+        "max_pos_streak": 21,
+        "max_neg_streak": 8,
+        "cumulative_return": 5.828919112383684,
+        "min_daily_return": -0.0962296004501969,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "NIL",
+        "sessions": 2573,
+        "mean_daily_return": 0.0016596677413257008,
+        "median_daily_return": -0.001127602294670793,
+        "std_daily_return": 0.04874724080926655,
+        "skewness": 19.00277083221032,
+        "excess_kurtosis": 777.5488732657936,
+        "positive_pct": 43.76214535561601,
+        "negative_pct": 51.49630781189273,
+        "zero_pct": 4.741546832491255,
+        "max_pos_streak": 12,
+        "max_neg_streak": 11,
+        "cumulative_return": 5.340000000000022,
+        "min_daily_return": -0.618018018018018,
+        "max_daily_return": 1.8254716981132075
+      },
+      {
+        "symbol": "MDB",
+        "sessions": 2899,
+        "mean_daily_return": 0.0010732393884663705,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.02972276095510554,
+        "skewness": -0.8704324218542998,
+        "excess_kurtosis": 11.699226831575258,
+        "positive_pct": 44.15315626077958,
+        "negative_pct": 48.18903070024147,
+        "zero_pct": 7.657813038978959,
+        "max_pos_streak": 20,
+        "max_neg_streak": 10,
+        "cumulative_return": 5.052631578947328,
+        "min_daily_return": -0.29144178874325366,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "FMDBL",
+        "sessions": 2671,
+        "mean_daily_return": 0.001129652818077397,
+        "median_daily_return": -0.0012174436419347678,
+        "std_daily_return": 0.030928660935350124,
+        "skewness": -0.7301771003659095,
+        "excess_kurtosis": 16.367291787600067,
+        "positive_pct": 43.69150131037065,
+        "negative_pct": 51.254211905653314,
+        "zero_pct": 5.054286783976039,
+        "max_pos_streak": 13,
+        "max_neg_streak": 11,
+        "cumulative_return": 4.510638297872348,
+        "min_daily_return": -0.40599675850891415,
+        "max_daily_return": 0.10000000000000009
+      }
+    ],
+    "bottom_10_cumulative_return": [
+      {
+        "symbol": "HBL",
+        "sessions": 2857,
+        "mean_daily_return": -4.054075789299233e-05,
+        "median_daily_return": -0.000617474529175599,
+        "std_daily_return": 0.02314477694322266,
+        "skewness": -1.8815806032512978,
+        "excess_kurtosis": 28.14981216474013,
+        "positive_pct": 42.912145607280365,
+        "negative_pct": 50.3675183759188,
+        "zero_pct": 6.72033601680084,
+        "max_pos_streak": 13,
+        "max_neg_streak": 9,
+        "cumulative_return": -0.5978494623655939,
+        "min_daily_return": -0.31611570247933884,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "SCB",
+        "sessions": 3132,
+        "mean_daily_return": 1.2771145023760885e-05,
+        "median_daily_return": 0.0,
+        "std_daily_return": 0.02219522006816789,
+        "skewness": -3.742371523841501,
+        "excess_kurtosis": 92.29064364788798,
+        "positive_pct": 45.21072796934866,
+        "negative_pct": 49.58492975734355,
+        "zero_pct": 5.20434227330779,
+        "max_pos_streak": 10,
+        "max_neg_streak": 9,
+        "cumulative_return": -0.5520295202952008,
+        "min_daily_return": -0.49948240165631475,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "NABIL",
+        "sessions": 3127,
+        "mean_daily_return": 4.841273187119969e-05,
+        "median_daily_return": -0.0006644518272425071,
+        "std_daily_return": 0.02150077426719814,
+        "skewness": -2.034799355536205,
+        "excess_kurtosis": 30.592552457753875,
+        "positive_pct": 42.91653341861209,
+        "negative_pct": 51.32715062360089,
+        "zero_pct": 5.756315957787017,
+        "max_pos_streak": 9,
+        "max_neg_streak": 13,
+        "cumulative_return": -0.45051194539248973,
+        "min_daily_return": -0.26932515337423313,
+        "max_daily_return": 0.102439024390244
+      },
+      {
+        "symbol": "NICA",
+        "sessions": 2777,
+        "mean_daily_return": 8.121434784288808e-05,
+        "median_daily_return": -0.0014265335235377208,
+        "std_daily_return": 0.022067631972823937,
+        "skewness": -1.669272085466959,
+        "excess_kurtosis": 28.527869293587674,
+        "positive_pct": 42.8159884767735,
+        "negative_pct": 51.99855959668708,
+        "zero_pct": 5.185451926539431,
+        "max_pos_streak": 9,
+        "max_neg_streak": 19,
+        "cumulative_return": -0.37698412698412276,
+        "min_daily_return": -0.2978936810431294,
+        "max_daily_return": 0.10056657223796028
+      },
+      {
+        "symbol": "HIDCL",
+        "sessions": 2102,
+        "mean_daily_return": 0.0002066504318261162,
+        "median_daily_return": -0.002726637239915064,
+        "std_daily_return": 0.027320384081320214,
+        "skewness": -0.2814043857179711,
+        "excess_kurtosis": 16.21513249070781,
+        "positive_pct": 38.72502378686965,
+        "negative_pct": 52.71170313986679,
+        "zero_pct": 8.563273073263558,
+        "max_pos_streak": 11,
+        "max_neg_streak": 9,
+        "cumulative_return": -0.3027855153203377,
+        "min_daily_return": -0.35665529010238906,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "ILI",
+        "sessions": 483,
+        "mean_daily_return": -0.0005255224587642599,
+        "median_daily_return": -0.0022421524663676085,
+        "std_daily_return": 0.019572268935199755,
+        "skewness": -1.3388060046920707,
+        "excess_kurtosis": 17.08082311332539,
+        "positive_pct": 43.064182194616976,
+        "negative_pct": 55.90062111801242,
+        "zero_pct": 1.0351966873706004,
+        "max_pos_streak": 6,
+        "max_neg_streak": 6,
+        "cumulative_return": -0.29412774725274604,
+        "min_daily_return": -0.18392857142857144,
+        "max_daily_return": 0.07186858316221767
+      },
+      {
+        "symbol": "CHL",
+        "sessions": 1804,
+        "mean_daily_return": 0.00033117650885663936,
+        "median_daily_return": -9.54198473282486e-05,
+        "std_daily_return": 0.03219008614685001,
+        "skewness": -0.07403465248467246,
+        "excess_kurtosis": 7.66908547962257,
+        "positive_pct": 40.74279379157428,
+        "negative_pct": 50.0,
+        "zero_pct": 9.257206208425721,
+        "max_pos_streak": 7,
+        "max_neg_streak": 9,
+        "cumulative_return": -0.2910216718266253,
+        "min_daily_return": -0.33503408473087704,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "AKPL",
+        "sessions": 1924,
+        "mean_daily_return": 0.00028546468159238337,
+        "median_daily_return": -0.0030403662992549707,
+        "std_daily_return": 0.029928402158450124,
+        "skewness": 0.09950984414597899,
+        "excess_kurtosis": 7.4698244756567895,
+        "positive_pct": 39.96881496881497,
+        "negative_pct": 53.74220374220374,
+        "zero_pct": 6.288981288981289,
+        "max_pos_streak": 8,
+        "max_neg_streak": 8,
+        "cumulative_return": -0.2699386503067497,
+        "min_daily_return": -0.30849478390461993,
+        "max_daily_return": 0.10000000000000009
+      },
+      {
+        "symbol": "UPPER",
+        "sessions": 1522,
+        "mean_daily_return": 0.00021249477163996983,
+        "median_daily_return": -0.0037383308178209895,
+        "std_daily_return": 0.02806322598013285,
+        "skewness": -0.0015025940829518506,
+        "excess_kurtosis": 16.946502144404747,
+        "positive_pct": 38.30486202365309,
+        "negative_pct": 56.63600525624178,
+        "zero_pct": 5.059132720105125,
+        "max_pos_streak": 7,
+        "max_neg_streak": 9,
+        "cumulative_return": -0.24508928571428623,
+        "min_daily_return": -0.3379953379953381,
+        "max_daily_return": 0.1517857142857142
+      },
+      {
+        "symbol": "CHCL",
+        "sessions": 3134,
+        "mean_daily_return": 0.00016496754093608146,
+        "median_daily_return": -0.0011655011655011815,
+        "std_daily_return": 0.022133121361646108,
+        "skewness": -0.5991940944964481,
+        "excess_kurtosis": 13.469078541913454,
+        "positive_pct": 43.20357370772176,
+        "negative_pct": 51.914486279514996,
+        "zero_pct": 4.881940012763241,
+        "max_pos_streak": 8,
+        "max_neg_streak": 12,
+        "cumulative_return": -0.22923588039867393,
+        "min_daily_return": -0.2244541484716157,
+        "max_daily_return": 0.10540540540540544
+      }
+    ],
+    "annual_proxy_summary": [
+      {
+        "year": 2012,
+        "sessions": 228,
+        "compounded_return": 1.077065147790023,
+        "mean_daily_return": 0.003385553599474049,
+        "daily_volatility": 0.018799487258604874,
+        "total_volume": 20265182.0
+      },
+      {
+        "year": 2013,
+        "sessions": 231,
+        "compounded_return": 0.9581791336892771,
+        "mean_daily_return": 0.0029923729407739606,
+        "daily_volatility": 0.012684568292166314,
+        "total_volume": 37770420.0
+      },
+      {
+        "year": 2014,
+        "sessions": 229,
+        "compounded_return": 0.5070907283265551,
+        "mean_daily_return": 0.001887721733675368,
+        "daily_volatility": 0.0138420028480328,
+        "total_volume": 77321332.0
+      },
+      {
+        "year": 2015,
+        "sessions": 217,
+        "compounded_return": 0.07339882180861657,
+        "mean_daily_return": 0.00043579850184822155,
+        "daily_volatility": 0.014731991211397072,
+        "total_volume": 51691799.0
+      },
+      {
+        "year": 2016,
+        "sessions": 232,
+        "compounded_return": 0.2295717770632859,
+        "mean_daily_return": 0.0009956972324478616,
+        "daily_volatility": 0.014461357720273073,
+        "total_volume": 143004174.0
+      },
+      {
+        "year": 2017,
+        "sessions": 230,
+        "compounded_return": -0.1437285665893152,
+        "mean_daily_return": -0.0005620210830505243,
+        "daily_volatility": 0.015092117266348124,
+        "total_volume": 123196691.0
+      },
+      {
+        "year": 2018,
+        "sessions": 235,
+        "compounded_return": -0.2721454185557004,
+        "mean_daily_return": -0.0012692329245804087,
+        "daily_volatility": 0.012824892521091258,
+        "total_volume": 120576015.0
+      },
+      {
+        "year": 2019,
+        "sessions": 246,
+        "compounded_return": -0.15936143590869434,
+        "mean_daily_return": -0.0006686687654648858,
+        "daily_volatility": 0.008602927971839909,
+        "total_volume": 170586187.0
+      },
+      {
+        "year": 2020,
+        "sessions": 184,
+        "compounded_return": 0.7707714249223794,
+        "mean_daily_return": 0.0032945822635493363,
+        "daily_volatility": 0.01923149531688224,
+        "total_volume": 665597076.0
+      },
+      {
+        "year": 2021,
+        "sessions": 239,
+        "compounded_return": 0.530485264433594,
+        "mean_daily_return": 0.001988033470240374,
+        "daily_volatility": 0.020357480140034204,
+        "total_volume": 1752558474.0
+      },
+      {
+        "year": 2022,
+        "sessions": 242,
+        "compounded_return": -0.24083619525973,
+        "mean_daily_return": -0.0009652752566620148,
+        "daily_volatility": 0.018685622633226706,
+        "total_volume": 642757264.0
+      },
+      {
+        "year": 2023,
+        "sessions": 227,
+        "compounded_return": 0.10122694822183242,
+        "mean_daily_return": 0.0005394244111885154,
+        "daily_volatility": 0.015232940342273325,
+        "total_volume": 673542489.0
+      },
+      {
+        "year": 2024,
+        "sessions": 232,
+        "compounded_return": 0.33809566059919005,
+        "mean_daily_return": 0.0013662873113935033,
+        "daily_volatility": 0.014914343837006874,
+        "total_volume": 1668034612.0
+      },
+      {
+        "year": 2025,
+        "sessions": 167,
+        "compounded_return": -0.06585139853741528,
+        "mean_daily_return": -0.0003502560351535918,
+        "daily_volatility": 0.010734452990847989,
+        "total_volume": 1347619046.0
+      }
+    ],
+    "monthly_proxy_summary": [
+      {
+        "month": 1,
+        "sessions": 287,
+        "mean_daily_return": 0.0022570332268837773,
+        "median_daily_return": 0.0009832593166429085,
+        "daily_volatility": 0.012757871773734851
+      },
+      {
+        "month": 2,
+        "sessions": 261,
+        "mean_daily_return": 0.000501036824576352,
+        "median_daily_return": -0.0009619814943442764,
+        "daily_volatility": 0.013623976975716285
+      },
+      {
+        "month": 3,
+        "sessions": 263,
+        "mean_daily_return": -0.0010487069235594682,
+        "median_daily_return": -0.002489547486958478,
+        "daily_volatility": 0.016213867116562062
+      },
+      {
+        "month": 4,
+        "sessions": 250,
+        "mean_daily_return": 0.0030871054283460797,
+        "median_daily_return": 0.0005199748137554612,
+        "daily_volatility": 0.01621899171620656
+      },
+      {
+        "month": 5,
+        "sessions": 245,
+        "mean_daily_return": -0.00022916396548482078,
+        "median_daily_return": 0.0007401765645210387,
+        "daily_volatility": 0.018498867573363456
+      },
+      {
+        "month": 6,
+        "sessions": 271,
+        "mean_daily_return": 0.0011523633760582843,
+        "median_daily_return": 0.0005538938993233447,
+        "daily_volatility": 0.014178156889660494
+      },
+      {
+        "month": 7,
+        "sessions": 309,
+        "mean_daily_return": 0.004746533092008577,
+        "median_daily_return": 0.003553024671404999,
+        "daily_volatility": 0.014421224331865051
+      },
+      {
+        "month": 8,
+        "sessions": 284,
+        "mean_daily_return": -0.0009966864717288393,
+        "median_daily_return": -0.0007266170698225061,
+        "daily_volatility": 0.014197614452900463
+      },
+      {
+        "month": 9,
+        "sessions": 260,
+        "mean_daily_return": -0.0010575257310297028,
+        "median_daily_return": -0.0014360271317673467,
+        "daily_volatility": 0.017459484576944358
+      },
+      {
+        "month": 10,
+        "sessions": 212,
+        "mean_daily_return": 0.0009249658999884554,
+        "median_daily_return": 0.00038457174038094373,
+        "daily_volatility": 0.012950926779406822
+      },
+      {
+        "month": 11,
+        "sessions": 234,
+        "mean_daily_return": 8.147344775097516e-05,
+        "median_daily_return": -0.0013772642393309422,
+        "daily_volatility": 0.014699398021596548
+      },
+      {
+        "month": 12,
+        "sessions": 263,
+        "mean_daily_return": 0.0007725696531794244,
+        "median_daily_return": -0.0014778712419224716,
+        "daily_volatility": 0.01781184002093263
+      }
+    ]
+  },
+  "volatility": {
+    "annualization_convention": {
+      "empirical_trading_sessions_per_year": 231,
+      "scaling_formula": "daily_std * sqrt(231)",
+      "note": "Assumes i.i.d. daily returns; actual volatility clustering causes sqrt(T) scaling to be approximate."
+    },
+    "proxy_rolling_volatility": {
+      "5d": {
+        "mean_daily_vol": 0.012150896096717382,
+        "median_daily_vol": 0.009788370936736505,
+        "max_daily_vol": 0.05584741691343413,
+        "mean_annualized_vol": 0.1846776319568621
+      },
+      "20d": {
+        "mean_daily_vol": 0.013570246984859377,
+        "median_daily_vol": 0.011803530220880003,
+        "max_daily_vol": 0.04240818212673728,
+        "mean_annualized_vol": 0.2062498978088223
+      },
+      "60d": {
+        "mean_daily_vol": 0.014401299407921482,
+        "median_daily_vol": 0.013732049540238801,
+        "max_daily_vol": 0.03220308690757696,
+        "mean_annualized_vol": 0.2188808011020028
+      }
+    },
+    "volatility_clustering": {
+      "proxy_return_acf_lags_1_10": {
+        "lag_1": 0.1853275821635498,
+        "lag_2": 0.00109464394851951,
+        "lag_3": 0.06413493288048479,
+        "lag_4": 0.058021162132065075,
+        "lag_5": 0.02339666890266051,
+        "lag_6": 0.058335767002582216,
+        "lag_7": 0.06340195840033926,
+        "lag_8": 0.032122148848105866,
+        "lag_9": 0.016753107317497032,
+        "lag_10": 0.05765905981169903
+      },
+      "proxy_squared_return_acf_lags_1_10": {
+        "lag_1": 0.3411505865959111,
+        "lag_2": 0.2420249424083951,
+        "lag_3": 0.17015607317610415,
+        "lag_4": 0.18887371484263277,
+        "lag_5": 0.1807970119571412,
+        "lag_6": 0.1526463850076417,
+        "lag_7": 0.15444857330516257,
+        "lag_8": 0.15168460309005422,
+        "lag_9": 0.15671354949907346,
+        "lag_10": 0.13551957702321027
+      },
+      "proxy_arch_lm_5lags": {
+        "lm_statistic": 475.6976900443646,
+        "lm_pvalue": 1.4031705116057598e-100,
+        "f_statistic": 111.94982368153644,
+        "f_pvalue": 4.2152211774554828e-109,
+        "n_observations": 3139
+      },
+      "individual_stocks_arch_lm_tested": 99,
+      "individual_stocks_arch_lm_significant_p05": 76,
+      "individual_stocks_arch_lm_significant_pct": 76.77
+    },
+    "top_10_most_volatile_stocks": [
+      {
+        "symbol": "NIL",
+        "sessions": 2573,
+        "daily_volatility": 0.04874724080926649,
+        "mean_abs_return": 0.01918108196890347,
+        "mean_volume": 17059.665759813448,
+        "annualized_volatility": 0.7408939164180918
+      },
+      {
+        "symbol": "BNL",
+        "sessions": 304,
+        "daily_volatility": 0.042516943369845246,
+        "mean_abs_return": 0.031232103201661494,
+        "mean_volume": 78.5657894736842,
+        "annualized_volatility": 0.6462015934535282
+      },
+      {
+        "symbol": "JOSHI",
+        "sessions": 1433,
+        "daily_volatility": 0.037522559800584374,
+        "mean_abs_return": 0.027047802768735345,
+        "mean_volume": 36835.86252616888,
+        "annualized_volatility": 0.5702935350425493
+      },
+      {
+        "symbol": "BEDC",
+        "sessions": 523,
+        "daily_volatility": 0.03624727996802026,
+        "mean_abs_return": 0.0269985934541287,
+        "mean_volume": 28727.726577437857,
+        "annualized_volatility": 0.5509109596599889
+      },
+      {
+        "symbol": "UNHPL",
+        "sessions": 1384,
+        "daily_volatility": 0.0362303322101749,
+        "mean_abs_return": 0.02695621021263663,
+        "mean_volume": 52322.15462427746,
+        "annualized_volatility": 0.5506533760413861
+      },
+      {
+        "symbol": "SAPDBL",
+        "sessions": 1334,
+        "daily_volatility": 0.03595949359204287,
+        "mean_abs_return": 0.026534305385614645,
+        "mean_volume": 36522.77736131934,
+        "annualized_volatility": 0.5465369854278078
+      },
+      {
+        "symbol": "BHPL",
+        "sessions": 621,
+        "daily_volatility": 0.03583015347412188,
+        "mean_abs_return": 0.025729911106969976,
+        "mean_volume": 8798.792270531401,
+        "annualized_volatility": 0.544571185827141
+      },
+      {
+        "symbol": "SINDU",
+        "sessions": 2198,
+        "daily_volatility": 0.03567939946636513,
+        "mean_abs_return": 0.025505686559014126,
+        "mean_volume": 19995.71110100091,
+        "annualized_volatility": 0.5422799232783613
+      },
+      {
+        "symbol": "MSHL",
+        "sessions": 438,
+        "daily_volatility": 0.035535549726577645,
+        "mean_abs_return": 0.0242600229582568,
+        "mean_volume": 9561.139269406392,
+        "annualized_volatility": 0.540093596517758
+      },
+      {
+        "symbol": "CITY",
+        "sessions": 522,
+        "daily_volatility": 0.03477244699202355,
+        "mean_abs_return": 0.021667931603137975,
+        "mean_volume": 21458.291187739465,
+        "annualized_volatility": 0.5284954390785442
+      }
+    ],
+    "top_10_least_volatile_stocks": [
+      {
+        "symbol": "NTC",
+        "sessions": 3119,
+        "daily_volatility": 0.017848236867197186,
+        "mean_abs_return": 0.01100151766639383,
+        "mean_volume": 23680.872394998398,
+        "annualized_volatility": 0.27126971484264556
+      },
+      {
+        "symbol": "ILI",
+        "sessions": 483,
+        "daily_volatility": 0.01957226893519975,
+        "mean_abs_return": 0.012927845801850116,
+        "mean_volume": 54839.85300207039,
+        "annualized_volatility": 0.29747273371484384
+      },
+      {
+        "symbol": "RNLI",
+        "sessions": 456,
+        "daily_volatility": 0.020341980198817073,
+        "mean_abs_return": 0.013667088552373648,
+        "mean_volume": 75411.875,
+        "annualized_volatility": 0.30917133210000924
+      },
+      {
+        "symbol": "NABIL",
+        "sessions": 3127,
+        "daily_volatility": 0.02150077426719816,
+        "mean_abs_return": 0.01202739158474386,
+        "mean_volume": 35627.000319795334,
+        "annualized_volatility": 0.32678347714436456
+      },
+      {
+        "symbol": "CLI",
+        "sessions": 446,
+        "daily_volatility": 0.021726817063528133,
+        "mean_abs_return": 0.013832182249757312,
+        "mean_volume": 66564.66367713004,
+        "annualized_volatility": 0.33021903021097376
+      },
+      {
+        "symbol": "GBIME",
+        "sessions": 2463,
+        "daily_volatility": 0.021981965967930405,
+        "mean_abs_return": 0.014120103286364536,
+        "mean_volume": 83525.83637840033,
+        "annualized_volatility": 0.3340969578211135
+      },
+      {
+        "symbol": "HEI",
+        "sessions": 713,
+        "daily_volatility": 0.02199774971224347,
+        "mean_abs_return": 0.016015990396511793,
+        "mean_volume": 32965.76016830294,
+        "annualized_volatility": 0.33433684996568847
+      },
+      {
+        "symbol": "NICA",
+        "sessions": 2777,
+        "daily_volatility": 0.02206763197282395,
+        "mean_abs_return": 0.013836043581404705,
+        "mean_volume": 59688.780698595605,
+        "annualized_volatility": 0.3353989683721887
+      },
+      {
+        "symbol": "CHCL",
+        "sessions": 3134,
+        "daily_volatility": 0.022133121361646104,
+        "mean_abs_return": 0.013798744426550592,
+        "mean_volume": 28774.352903637526,
+        "annualized_volatility": 0.336394320908307
+      },
+      {
+        "symbol": "SCB",
+        "sessions": 3132,
+        "daily_volatility": 0.022195220068167883,
+        "mean_abs_return": 0.012594204292313109,
+        "mean_volume": 14446.380268199233,
+        "annualized_volatility": 0.3373381395350768
+      }
+    ]
+  },
+  "correlation": {
+    "analyzed_stocks": [
+      "AHPC",
+      "AKJCL",
+      "AKPL",
+      "API",
+      "CLI",
+      "GBIME",
+      "HATHY",
+      "HIDCL",
+      "HRL",
+      "ILI",
+      "JBBL",
+      "KBL",
+      "MBL",
+      "NBL",
+      "NHPC",
+      "NICA",
+      "NMB",
+      "NRIC",
+      "PCBL",
+      "RHPL",
+      "RNLI",
+      "SAHAS",
+      "SANIMA",
+      "SHIVM",
+      "SHPC",
+      "SNLI",
+      "SPDL",
+      "UNHPL",
+      "UPCL",
+      "UPPER"
+    ],
+    "mean_pairwise_pearson": 0.4164510158513153,
+    "median_pairwise_pearson": 0.40525315445722376,
+    "mean_pairwise_spearman": 0.4805967104103049,
+    "top_10_correlated_pairs": [
+      {
+        "stock_a": "UNHPL",
+        "stock_b": "UPCL",
+        "pearson_r": 0.6749958430130758,
+        "spearman_rho": 0.6594810214491857
+      },
+      {
+        "stock_a": "HRL",
+        "stock_b": "NRIC",
+        "pearson_r": 0.6704169965928323,
+        "spearman_rho": 0.6906462096391354
+      },
+      {
+        "stock_a": "AKJCL",
+        "stock_b": "UNHPL",
+        "pearson_r": 0.6398727377824652,
+        "spearman_rho": 0.6456496979249842
+      },
+      {
+        "stock_a": "SPDL",
+        "stock_b": "UPCL",
+        "pearson_r": 0.638154663804407,
+        "spearman_rho": 0.632658831181235
+      },
+      {
+        "stock_a": "API",
+        "stock_b": "UPCL",
+        "pearson_r": 0.634151532705791,
+        "spearman_rho": 0.6478784720948023
+      },
+      {
+        "stock_a": "NHPC",
+        "stock_b": "UPCL",
+        "pearson_r": 0.6305339446275411,
+        "spearman_rho": 0.6029805064057787
+      },
+      {
+        "stock_a": "AKPL",
+        "stock_b": "API",
+        "pearson_r": 0.6215641850051936,
+        "spearman_rho": 0.6035234169439778
+      },
+      {
+        "stock_a": "SPDL",
+        "stock_b": "UNHPL",
+        "pearson_r": 0.6207152992826305,
+        "spearman_rho": 0.6145411921806408
+      },
+      {
+        "stock_a": "CLI",
+        "stock_b": "ILI",
+        "pearson_r": 0.61709506023922,
+        "spearman_rho": 0.7230860851091385
+      },
+      {
+        "stock_a": "ILI",
+        "stock_b": "RNLI",
+        "pearson_r": 0.6170924549513259,
+        "spearman_rho": 0.6993280026283554
+      }
+    ],
+    "bottom_10_correlated_pairs": [
+      {
+        "stock_a": "AHPC",
+        "stock_b": "NBL",
+        "pearson_r": 0.22453027849408902,
+        "spearman_rho": 0.34502293553952745
+      },
+      {
+        "stock_a": "CLI",
+        "stock_b": "SAHAS",
+        "pearson_r": 0.23747124301350975,
+        "spearman_rho": 0.3470243705942536
+      },
+      {
+        "stock_a": "AKJCL",
+        "stock_b": "NICA",
+        "pearson_r": 0.2622316717110236,
+        "spearman_rho": 0.36206241949048856
+      },
+      {
+        "stock_a": "HATHY",
+        "stock_b": "SAHAS",
+        "pearson_r": 0.26996392983155765,
+        "spearman_rho": 0.3790578037570487
+      },
+      {
+        "stock_a": "AHPC",
+        "stock_b": "SANIMA",
+        "pearson_r": 0.2702097244828171,
+        "spearman_rho": 0.3355664430340911
+      },
+      {
+        "stock_a": "JBBL",
+        "stock_b": "NBL",
+        "pearson_r": 0.2715513763102775,
+        "spearman_rho": 0.41368464183451586
+      },
+      {
+        "stock_a": "AHPC",
+        "stock_b": "NICA",
+        "pearson_r": 0.2724243894518853,
+        "spearman_rho": 0.3500399162208855
+      },
+      {
+        "stock_a": "AKJCL",
+        "stock_b": "GBIME",
+        "pearson_r": 0.2760104584206982,
+        "spearman_rho": 0.38429363493558316
+      },
+      {
+        "stock_a": "AHPC",
+        "stock_b": "NMB",
+        "pearson_r": 0.2776354577386372,
+        "spearman_rho": 0.33100944439748975
+      },
+      {
+        "stock_a": "AKJCL",
+        "stock_b": "NMB",
+        "pearson_r": 0.28115574302239577,
+        "spearman_rho": 0.36085053831329456
+      }
+    ],
+    "tail_correlation_analysis": {
+      "extreme_day_threshold_abs_proxy_return": 0.02443330391714096,
+      "mean_corr_extreme_days": 0.7261505279725825,
+      "mean_corr_normal_days": 0.25469637913452886,
+      "correlation_increase_in_extremes": 0.47145414883805364
+    },
+    "hierarchical_clusters": {
+      "Cluster_2": [
+        "AHPC",
+        "AKJCL",
+        "AKPL",
+        "API",
+        "NHPC",
+        "RHPL",
+        "RNLI",
+        "SHPC",
+        "SPDL",
+        "UNHPL",
+        "UPCL",
+        "UPPER"
+      ],
+      "Cluster_3": [
+        "CLI",
+        "ILI",
+        "SNLI"
+      ],
+      "Cluster_1": [
+        "GBIME",
+        "KBL",
+        "MBL",
+        "NICA",
+        "NMB",
+        "PCBL",
+        "SANIMA"
+      ],
+      "Cluster_5": [
+        "HATHY",
+        "HRL",
+        "JBBL",
+        "NRIC",
+        "SHIVM"
+      ],
+      "Cluster_4": [
+        "HIDCL",
+        "NBL",
+        "SAHAS"
+      ]
+    },
+    "diversification_study": {
+      "average_single_stock_daily_vol": 0.026876765250391108,
+      "low_corr_5stock_basket": [
+        "AHPC",
+        "NBL",
+        "NICA",
+        "SANIMA",
+        "JBBL"
+      ],
+      "low_corr_5stock_daily_vol": 0.01841815078559852,
+      "high_corr_5stock_basket": [
+        "SPDL",
+        "API",
+        "NHPC",
+        "AKPL",
+        "AHPC"
+      ],
+      "high_corr_5stock_daily_vol": 0.02542596724582767,
+      "disclaimer": "Historical diversification reduces realized sample volatility, especially when combining lower-correlated stocks, but correlations rise during market stress and historical diversification does not guarantee future risk reduction."
+    }
+  },
+  "regimes": [
+    {
+      "regime": "Bull / High-Vol",
+      "sessions": 917,
+      "pct_of_classified_sessions": 30.97,
+      "mean_daily_return": 0.0017760641834445867,
+      "median_daily_return": 0.0006245563741872841,
+      "daily_volatility": 0.017818156700620102,
+      "positive_day_pct": 51.91,
+      "mean_total_volume": 4075361.2170119956
+    },
+    {
+      "regime": "Bull / Low-Vol",
+      "sessions": 733,
+      "pct_of_classified_sessions": 24.76,
+      "mean_daily_return": 0.003135713026509534,
+      "median_daily_return": 0.002038530472780531,
+      "daily_volatility": 0.010403916878227124,
+      "positive_day_pct": 59.62,
+      "mean_total_volume": 2279139.144611187
+    },
+    {
+      "regime": "Bear / Low-Vol",
+      "sessions": 672,
+      "pct_of_classified_sessions": 22.7,
+      "mean_daily_return": -0.0010919116225613823,
+      "median_daily_return": -0.0015963548235975768,
+      "daily_volatility": 0.010420446658258047,
+      "positive_day_pct": 42.71,
+      "mean_total_volume": 1485049.7648809524
+    },
+    {
+      "regime": "Bear / High-Vol",
+      "sessions": 639,
+      "pct_of_classified_sessions": 21.58,
+      "mean_daily_return": -0.0013411916461798347,
+      "median_daily_return": -0.0024163733932081677,
+      "daily_volatility": 0.01858941872846051,
+      "positive_day_pct": 43.19,
+      "mean_total_volume": 1682357.0892018778
+    }
+  ]
+}

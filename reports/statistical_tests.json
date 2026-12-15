@@ -1,0 +1,218 @@
+{
+  "generated_at_utc": "2026-12-15T00:57:26.900374+00:00",
+  "multiple_testing_correction": "Benjamini-Hochberg FDR (alpha = 0.05)",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "title": "Trading Volume and Volatility (Absolute Returns)",
+      "research_question": "Is trading volume significantly associated with return magnitude (|R_t|) in NEPSE?",
+      "h0": "Log trading volume and absolute daily returns have no statistically significant association (rho = 0).",
+      "h1": "Log trading volume and absolute daily returns have a statistically significant association (rho != 0).",
+      "method": "Pearson r, Spearman rank correlation rho, and HC3 robust OLS regression of |R_t| on log(1 + Volume).",
+      "assumptions": "Monotonicity (Spearman); heteroskedasticity-consistent standard errors (HC3) relax homoskedasticity; pooled panel observations exhibit cross-sectional and serial dependence.",
+      "sample_size": 201010,
+      "primary_test_statistic": 0.08830762943588802,
+      "primary_test_statistic_name": "Spearman rho",
+      "p_value": 0.0,
+      "effect_size": "Spearman rho = 0.0883, Pearson r = 0.0776, OLS R^2 = 0.0060, slope = 0.000796",
+      "details": {
+        "pearson_r": 0.0775969136373039,
+        "pearson_p": 5.582292404676182e-266,
+        "spearman_rho": 0.08830762943588802,
+        "spearman_p": 0.0,
+        "ols_slope": 0.0007955294202919118,
+        "ols_r_squared": 0.006021281006035051,
+        "ols_p_hc3": 1.0359184325498414e-206
+      },
+      "interpretation": "Higher trading volume is positively associated with larger absolute returns (Spearman rho = 0.0883, OLS R^2 = 0.0060). Statistical significance is strong given the large sample, while the modest R^2 shows volume explains only a small fraction of single-day return magnitude.",
+      "limitations": "Association is contemporaneous and does NOT imply causation; pooled panel p-values are inflated by cross-stock correlation.",
+      "fdr_adjusted_p_value": 0.0,
+      "reject_h0_fdr_05": true
+    },
+    {
+      "id": "H2",
+      "title": "Normality of Daily Market Returns",
+      "research_question": "Are daily NEPSE equal-weighted proxy returns normally distributed?",
+      "h0": "Daily equal-weighted proxy returns follow a normal distribution (skewness = 0, excess kurtosis = 0).",
+      "h1": "Daily equal-weighted proxy returns deviate from normality.",
+      "method": "Jarque-Bera test and Shapiro-Wilk test on the equal-weighted proxy return series.",
+      "assumptions": "Tests evaluate univariate marginal normality; serial dependence in returns/volatility affects finite-sample distributions.",
+      "sample_size": 3139,
+      "primary_test_statistic": 1125.0807543864003,
+      "primary_test_statistic_name": "Jarque-Bera stat",
+      "p_value": 4.918337615306131e-245,
+      "effect_size": "Skewness = 0.3475, Excess Kurtosis = 2.8559, Shapiro-Wilk W = 0.9538",
+      "details": {
+        "jarque_bera_stat": 1125.0807543864003,
+        "jarque_bera_p": 4.918337615306131e-245,
+        "shapiro_wilk_w": 0.9537567235609333,
+        "shapiro_wilk_p": 1.9590445767999008e-30,
+        "skewness": 0.34754939213885294,
+        "excess_kurtosis": 2.855910852768182
+      },
+      "interpretation": "Normality is strongly rejected (JB = 1125.08, excess kurtosis = 2.86, Shapiro-Wilk W = 0.9538). NEPSE returns exhibit pronounced heavy tails (leptokurtosis), meaning extreme moves occur far more frequently than a Gaussian model predicts.",
+      "limitations": "Large sample sizes make normality tests sensitive even to small deviations; however, the large excess kurtosis confirms practical non-normality.",
+      "fdr_adjusted_p_value": 1.2295844038265327e-244,
+      "reject_h0_fdr_05": true
+    },
+    {
+      "id": "H3",
+      "title": "Volatility Clustering (Conditional Heteroskedasticity)",
+      "research_question": "Do large NEPSE return movements tend to be followed by large movements?",
+      "h0": "Squared daily returns have no autoregressive conditional heteroskedasticity (no ARCH effects up to lag 5).",
+      "h1": "Squared daily returns exhibit significant ARCH effects (volatility clustering).",
+      "method": "Engle's ARCH-LM test (5 lags) and Ljung-Box Q-test on returns and squared returns.",
+      "assumptions": "Stationary return series with finite fourth moment (heavy tails may affect asymptotic size).",
+      "sample_size": 3139,
+      "primary_test_statistic": 475.6976900443646,
+      "primary_test_statistic_name": "ARCH-LM (5 lags)",
+      "p_value": 1.4031705116057598e-100,
+      "effect_size": "Squared-return ACF(1) = 0.3412, ACF(5) = 0.1808, Ljung-Box Q(5) on R^2 = 848.30",
+      "details": {
+        "arch_lm_stat": 475.6976900443646,
+        "arch_lm_p": 1.4031705116057598e-100,
+        "arch_f_stat": 111.94982368153644,
+        "arch_f_p": 4.2152211774554828e-109,
+        "ljung_box_r_q5": 132.77043814678137,
+        "ljung_box_r_p5": 6.144862018758353e-27,
+        "ljung_box_r2_q5": 848.295582648631,
+        "ljung_box_r2_p5": 4.1127215597219727e-181,
+        "acf_r2_lag1": 0.3411505865959111,
+        "acf_r2_lag5": 0.1807970119571412
+      },
+      "interpretation": "Strong volatility clustering is detected (ARCH-LM = 475.70, squared-return ACF(1) = 0.3412). Turbulent sessions cluster together, supporting the predictability of near-term volatility in Experiment B.",
+      "limitations": "ARCH-LM tests linear dependence in squared returns and can be influenced by structural regime shifts or extreme outliers.",
+      "fdr_adjusted_p_value": 2.338617519342933e-100,
+      "reject_h0_fdr_05": true
+    },
+    {
+      "id": "H4",
+      "title": "Short-Term Momentum Persistence (5-Session Horizon)",
+      "research_question": "Do trailing 5-session returns contain predictive information about subsequent 5-session returns?",
+      "h0": "Trailing 5-session returns have zero rank correlation with subsequent 5-session returns out-of-sample.",
+      "h1": "Trailing 5-session returns have a non-zero rank correlation with subsequent 5-session returns out-of-sample.",
+      "method": "Spearman rank correlation and HC3 OLS evaluated on a chronological out-of-sample split (final 30% of dates).",
+      "assumptions": "Overlapping 5-session windows introduce serial correlation in residuals; out-of-sample evaluation guards against overfitting.",
+      "sample_size": 59995,
+      "primary_test_statistic": 0.009509706836966864,
+      "primary_test_statistic_name": "OOS Spearman rho",
+      "p_value": 0.019843177981176553,
+      "effect_size": "OOS Spearman rho = 0.0095 (In-sample rho = 0.0156), OOS OLS R^2 = 0.01136",
+      "details": {
+        "split_date": "2022-11-30",
+        "in_sample_n": 140019,
+        "in_sample_spearman_rho": 0.015603107073699605,
+        "in_sample_p": 5.256315078166092e-09,
+        "oos_n": 59995,
+        "oos_spearman_rho": 0.009509706836966864,
+        "oos_p": 0.019843177981176553,
+        "oos_ols_slope": 0.10491546118394747,
+        "oos_ols_r_squared": 0.0113607411199661
+      },
+      "interpretation": "Out-of-sample rank correlation between trailing and forward 5-session returns is rho = 0.0095 (OLS R^2 = 0.01136). Even when statistically non-zero due to large N, the tiny R^2 indicates weak practical standalone predictability from simple 5-day momentum.",
+      "limitations": "Overlapping 5-session targets inflate effective sample size and do not account for transaction costs or liquidity.",
+      "fdr_adjusted_p_value": 0.019843177981176553,
+      "reject_h0_fdr_05": true
+    },
+    {
+      "id": "H5",
+      "title": "Return and Volatility Differences Across Causal Market Regimes",
+      "research_question": "Do daily return magnitudes and variances differ across causally defined Bull/Bear x Low/High-Vol regimes?",
+      "h0": "Return dispersion (variance) and absolute return distributions are identical across all four causal market regimes.",
+      "h1": "At least one market regime differs significantly in return dispersion or absolute return distribution.",
+      "method": "Brown-Forsythe (median-centered Levene) variance test and Kruskal-Wallis test across 4 strictly causal regimes.",
+      "assumptions": "Regimes are assigned using only trailing 60-session returns and expanding historical volatility medians (zero future leakage).",
+      "sample_size": 2961,
+      "primary_test_statistic": 73.76006749344181,
+      "primary_test_statistic_name": "Levene (Brown-Forsythe) F",
+      "p_value": 5.288596831763656e-46,
+      "effect_size": "Levene F = 73.76, Kruskal-Wallis |R| H = 171.74 (epsilon^2 = 0.0580)",
+      "details": {
+        "levene_f": 73.76006749344181,
+        "levene_p": 5.288596831763656e-46,
+        "kruskal_return_h": 69.26463519079152,
+        "kruskal_return_p": 6.133537457655173e-15,
+        "kruskal_abs_return_h": 171.73626672049613,
+        "kruskal_abs_return_p": 5.3681136329299135e-37,
+        "epsilon_squared_abs_return": 0.05801900902719464,
+        "regime_summary": [
+          {
+            "regime": "Bull / High-Vol",
+            "sessions": 917,
+            "pct_of_classified_sessions": 30.97,
+            "mean_daily_return": 0.0017760641834445867,
+            "median_daily_return": 0.0006245563741872841,
+            "daily_volatility": 0.017818156700620102,
+            "positive_day_pct": 51.91,
+            "mean_total_volume": 4075361.2170119956
+          },
+          {
+            "regime": "Bull / Low-Vol",
+            "sessions": 733,
+            "pct_of_classified_sessions": 24.76,
+            "mean_daily_return": 0.003135713026509534,
+            "median_daily_return": 0.002038530472780531,
+            "daily_volatility": 0.010403916878227124,
+            "positive_day_pct": 59.62,
+            "mean_total_volume": 2279139.144611187
+          },
+          {
+            "regime": "Bear / Low-Vol",
+            "sessions": 672,
+            "pct_of_classified_sessions": 22.7,
+            "mean_daily_return": -0.0010919116225613823,
+            "median_daily_return": -0.0015963548235975768,
+            "daily_volatility": 0.010420446658258047,
+            "positive_day_pct": 42.71,
+            "mean_total_volume": 1485049.7648809524
+          },
+          {
+            "regime": "Bear / High-Vol",
+            "sessions": 639,
+            "pct_of_classified_sessions": 21.58,
+            "mean_daily_return": -0.0013411916461798347,
+            "median_daily_return": -0.0024163733932081677,
+            "daily_volatility": 0.01858941872846051,
+            "positive_day_pct": 43.19,
+            "mean_total_volume": 1682357.0892018778
+          }
+        ]
+      },
+      "interpretation": "Return dispersion differs substantially across causal regimes (Levene F = 73.76, Kruskal-Wallis epsilon^2 = 0.0580), confirming that NEPSE alternates between distinct low-volatility and high-volatility market states.",
+      "limitations": "Regime labels depend on the 60-session lookback choice and exhibit serial persistence.",
+      "fdr_adjusted_p_value": 6.6107460397045695e-46,
+      "reject_h0_fdr_05": true
+    }
+  ],
+  "technical_indicator_empirical_tests": {
+    "rsi_oversold_vs_overbought": {
+      "n_oversold_lt30": 11489,
+      "n_overbought_gt70": 15778,
+      "mean_fwd_5d_ret_oversold": 0.0034623784439626504,
+      "mean_fwd_5d_ret_overbought": 0.019033261127613867,
+      "mann_whitney_u": 85418645.0,
+      "p_value": 4.2812744367189487e-16
+    },
+    "sma_5_vs_20_state": {
+      "n_above": 91836,
+      "n_below_or_eq": 106878,
+      "mean_fwd_5d_ret_above": 0.009286248636713488,
+      "mean_fwd_5d_ret_below": -0.0008704926863608979,
+      "mann_whitney_u": 5223594823.0,
+      "p_value": 1.3271363711313906e-135
+    },
+    "bollinger_breakout_vs_volatility": {
+      "n_breakout": 22576,
+      "n_inside": 176138,
+      "mean_fwd_5d_vol_breakout": 0.027694347369251485,
+      "mean_fwd_5d_vol_inside": 0.02120533739324539,
+      "mann_whitney_u": 2445413917.0,
+      "p_value": 0.0
+    },
+    "obv_5d_change_vs_fwd_5d_return": {
+      "n_observations": 200007,
+      "spearman_rho": 0.02403115483411424,
+      "p_value": 6.008175883472784e-27
+    }
+  }
+}
