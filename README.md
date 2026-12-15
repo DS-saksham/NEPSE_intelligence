@@ -38,7 +38,6 @@ All findings are generated dynamically from pipeline artifacts ([reports/researc
 NEPSE_Intelligence/
 ├── README.md
 ├── requirements.txt
-├── .streamlit/config.toml
 ├── data/
 │   ├── raw/                # Original Kaggle CSVs (gitignored)
 │   ├── interim/            # Combined raw snapshot (gitignored)
