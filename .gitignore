@@ -1,0 +1,36 @@
+# Raw, interim, and processed data (keep .gitkeep only)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained model binaries
+models/*.joblib
+models/*.pkl
+models/*.bin
+models/*.json
+models/classification/*
+models/regression/*
+!models/.gitkeep
+
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
