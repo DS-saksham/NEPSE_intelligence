@@ -98,9 +98,29 @@ def style_plotly_figure(
     return fig
 
 
+@st.cache_resource(show_spinner="Preparing historical NEPSE dataset for first-time startup...")
+def ensure_processed_data() -> None:
+    """Download raw data and build processed parquet files if absent (e.g. on Streamlit Cloud)."""
+    clean_path = CONFIG.data_processed_dir / "nepse_clean.parquet"
+    feat_path = CONFIG.data_processed_dir / "features_panel.parquet"
+    if clean_path.exists() and feat_path.exists():
+        return
+
+    from src.data.download_data import download_nepse_dataset
+    from src.data.preprocess import run_preprocessing
+    from src.features.feature_pipeline import build_feature_dataset
+
+    CONFIG.ensure_directories()
+    download_nepse_dataset(force=False)
+    clean_df, _ = run_preprocessing()
+    build_feature_dataset(clean_df, save_output=True)
+
+
 @st.cache_data(show_spinner=False)
 def load_clean_panel() -> pd.DataFrame:
     path = CONFIG.data_processed_dir / "nepse_clean.parquet"
+    if not path.exists():
+        ensure_processed_data()
     if not path.exists():
         raise FileNotFoundError(
             f"Cleaned dataset missing at {path}. Run `python -m src.run_pipeline` first."
@@ -113,6 +133,8 @@ def load_clean_panel() -> pd.DataFrame:
 @st.cache_data(show_spinner=False)
 def load_features_panel() -> pd.DataFrame:
     path = CONFIG.data_processed_dir / "features_panel.parquet"
+    if not path.exists():
+        ensure_processed_data()
     if not path.exists():
         raise FileNotFoundError(
             f"Features dataset missing at {path}. Run `python -m src.run_pipeline` first."
