@@ -1,3 +1,10 @@
+# Local agent & prompt instructions (keep local, do not push)
+AGENT.md
+CLAUDE.md
+GEMINI.md
+.agent/
+.cursor/
+
 # Raw, interim, and processed data (keep .gitkeep only)
 data/raw/*
 !data/raw/.gitkeep
@@ -5,6 +12,7 @@ data/interim/*
 !data/interim/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+*.zip
 
 # Trained model binaries & SHAP parquet samples
 models/*.joblib
@@ -16,22 +24,36 @@ models/regression/*
 !models/.gitkeep
 reports/shap/*.parquet
 
-# Python environments & caches
+# Python environments, caches & build artifacts
 .venv/
 venv/
 env/
 __pycache__/
 *.py[cod]
 *$py.class
+build/
+dist/
+*.egg-info/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Logs & OS files
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs, secrets & OS files
 *.log
 .DS_Store
 Thumbs.db
 .env
+.env.*
+kaggle.json

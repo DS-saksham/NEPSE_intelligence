@@ -36,7 +36,6 @@ All findings are generated dynamically from pipeline artifacts ([reports/researc
 
 ```text
 NEPSE_Intelligence/
-├── AGENT.md
 ├── README.md
 ├── requirements.txt
 ├── .streamlit/config.toml
