@@ -1,0 +1,391 @@
+{
+  "generated_at_utc": "2026-12-15T00:49:04.480248+00:00",
+  "dataset_summary": {
+    "num_csv_files": 100,
+    "num_companies": 100,
+    "total_rows": 201115,
+    "num_columns": 24,
+    "columns": [
+      "symbol",
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "percent_change_raw",
+      "volume",
+      "turnover",
+      "raw_daily_return",
+      "raw_log_return",
+      "raw_sma_5",
+      "raw_sma_20",
+      "raw_ema_12",
+      "raw_ema_26",
+      "raw_rsi_14",
+      "raw_macd",
+      "raw_macd_signal",
+      "raw_atr_14",
+      "raw_bb_middle",
+      "raw_bb_std",
+      "raw_bb_upper",
+      "raw_bb_lower",
+      "raw_obv"
+    ],
+    "earliest_date": "2012-01-01",
+    "latest_date": "2025-09-21",
+    "unique_trading_sessions": 3140,
+    "median_sessions_per_full_year": 231,
+    "invalid_date_rows": 0,
+    "precomputed_technical_indicators_present": true,
+    "precomputed_technical_columns": [
+      "raw_daily_return",
+      "raw_log_return",
+      "raw_sma_5",
+      "raw_sma_20",
+      "raw_ema_12",
+      "raw_ema_26",
+      "raw_rsi_14",
+      "raw_macd",
+      "raw_macd_signal",
+      "raw_atr_14",
+      "raw_bb_middle",
+      "raw_bb_std",
+      "raw_bb_upper",
+      "raw_bb_lower",
+      "raw_obv"
+    ],
+    "corporate_action_adjustment_assessment": "Prices appear unadjusted for at least some corporate actions (bonus/right shares), evidenced by 278 single-day drops exceeding -15% despite NEPSE's +/-10% circuit limit."
+  },
+  "ticker_consistency": {
+    "inconsistent_casing_or_whitespace": 0,
+    "file_name_vs_symbol_mismatch": 0
+  },
+  "duplicate_report": {
+    "exact_duplicate_rows": 0,
+    "duplicate_symbol_date_rows": 0
+  },
+  "ohlc_and_price_validation": {
+    "zero_or_negative_open": 20,
+    "zero_or_negative_high": 10,
+    "zero_or_negative_low": 10,
+    "zero_or_negative_close": 1,
+    "negative_volume": 0,
+    "zero_volume": 0,
+    "high_lt_low": 0,
+    "high_lt_open": 8034,
+    "high_lt_close": 36,
+    "low_gt_open": 7586,
+    "low_gt_close": 60,
+    "any_ohlc_violation": 15715
+  },
+  "extreme_returns_report": {
+    "threshold": 0.15,
+    "total_extreme_returns": 288,
+    "positive_extreme_returns": 10,
+    "negative_extreme_returns": 278,
+    "top_10_examples": [
+      {
+        "symbol": "NIL",
+        "date": "2014-09-15",
+        "close": 599.0,
+        "daily_return": 1.825472
+      },
+      {
+        "symbol": "MBL",
+        "date": "2016-04-14",
+        "close": 0.0,
+        "daily_return": -1.0
+      },
+      {
+        "symbol": "NBL",
+        "date": "2013-05-09",
+        "close": 145.0,
+        "daily_return": -0.727444
+      },
+      {
+        "symbol": "NIL",
+        "date": "2014-09-14",
+        "close": 212.0,
+        "daily_return": -0.618018
+      },
+      {
+        "symbol": "NBL",
+        "date": "2012-12-18",
+        "close": 414.0,
+        "daily_return": 0.617188
+      },
+      {
+        "symbol": "DDBL",
+        "date": "2017-02-13",
+        "close": 873.0,
+        "daily_return": -0.549536
+      },
+      {
+        "symbol": "SCB",
+        "date": "2017-12-31",
+        "close": 967.0,
+        "daily_return": -0.499482
+      },
+      {
+        "symbol": "NIL",
+        "date": "2016-12-29",
+        "close": 820.0,
+        "daily_return": -0.490683
+      },
+      {
+        "symbol": "MFIL",
+        "date": "2016-12-26",
+        "close": 179.0,
+        "daily_return": -0.490028
+      },
+      {
+        "symbol": "RBCL",
+        "date": "2017-04-23",
+        "close": 11089.0,
+        "daily_return": -0.48662
+      }
+    ]
+  },
+  "precomputed_indicator_audit": {
+    "first_day_rsi_14_non_null_companies": 100
+  },
+  "missing_value_report": {
+    "symbol": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "date": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "open": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "high": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "low": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "close": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "percent_change_raw": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "volume": {
+      "missing_count": 4,
+      "missing_pct": 0.002
+    },
+    "turnover": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "raw_daily_return": {
+      "missing_count": 100,
+      "missing_pct": 0.0497
+    },
+    "raw_log_return": {
+      "missing_count": 100,
+      "missing_pct": 0.0497
+    },
+    "raw_sma_5": {
+      "missing_count": 400,
+      "missing_pct": 0.1989
+    },
+    "raw_sma_20": {
+      "missing_count": 1900,
+      "missing_pct": 0.9447
+    },
+    "raw_ema_12": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "raw_ema_26": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "raw_rsi_14": {
+      "missing_count": 1300,
+      "missing_pct": 0.6464
+    },
+    "raw_macd": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "raw_macd_signal": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "raw_atr_14": {
+      "missing_count": 1300,
+      "missing_pct": 0.6464
+    },
+    "raw_bb_middle": {
+      "missing_count": 1900,
+      "missing_pct": 0.9447
+    },
+    "raw_bb_std": {
+      "missing_count": 1900,
+      "missing_pct": 0.9447
+    },
+    "raw_bb_upper": {
+      "missing_count": 1900,
+      "missing_pct": 0.9447
+    },
+    "raw_bb_lower": {
+      "missing_count": 1900,
+      "missing_pct": 0.9447
+    },
+    "raw_obv": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    }
+  },
+  "data_type_report": {
+    "symbol": "str",
+    "date": "str",
+    "open": "float64",
+    "high": "float64",
+    "low": "float64",
+    "close": "float64",
+    "percent_change_raw": "str",
+    "volume": "float64",
+    "turnover": "float64",
+    "raw_daily_return": "float64",
+    "raw_log_return": "float64",
+    "raw_sma_5": "float64",
+    "raw_sma_20": "float64",
+    "raw_ema_12": "float64",
+    "raw_ema_26": "float64",
+    "raw_rsi_14": "float64",
+    "raw_macd": "float64",
+    "raw_macd_signal": "float64",
+    "raw_atr_14": "float64",
+    "raw_bb_middle": "float64",
+    "raw_bb_std": "float64",
+    "raw_bb_upper": "float64",
+    "raw_bb_lower": "float64",
+    "raw_obv": "float64"
+  },
+  "date_coverage_by_year": {
+    "2012": 229,
+    "2013": 231,
+    "2014": 229,
+    "2015": 217,
+    "2016": 232,
+    "2017": 230,
+    "2018": 235,
+    "2019": 246,
+    "2020": 184,
+    "2021": 239,
+    "2022": 242,
+    "2023": 227,
+    "2024": 232,
+    "2025": 167
+  },
+  "company_coverage_summary": {
+    "min_observations": 37,
+    "median_observations": 2202.5,
+    "mean_observations": 2011.15,
+    "max_observations": 3136,
+    "companies_with_ge_250_sessions": 99,
+    "companies_with_ge_1000_sessions": 80,
+    "top_5_most_covered": [
+      {
+        "_sym": "EBL",
+        "observations": 3136,
+        "first_date": "2012-01-01",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 13.71
+      },
+      {
+        "_sym": "CHCL",
+        "observations": 3135,
+        "first_date": "2012-01-01",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 13.71
+      },
+      {
+        "_sym": "SCB",
+        "observations": 3133,
+        "first_date": "2012-01-01",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 13.71
+      },
+      {
+        "_sym": "PCBL",
+        "observations": 3132,
+        "first_date": "2012-01-01",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 13.71
+      },
+      {
+        "_sym": "ADBL",
+        "observations": 3131,
+        "first_date": "2012-01-01",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 13.71
+      }
+    ],
+    "bottom_5_least_covered": [
+      {
+        "_sym": "SANVI",
+        "observations": 37,
+        "first_date": "2025-07-20",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 0.16
+      },
+      {
+        "_sym": "BNL",
+        "observations": 305,
+        "first_date": "2012-04-12",
+        "last_date": "2025-09-07",
+        "zero_volume_days": 0,
+        "span_years": 13.4
+      },
+      {
+        "_sym": "HRL",
+        "observations": 393,
+        "first_date": "2024-01-08",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 1.69
+      },
+      {
+        "_sym": "MSHL",
+        "observations": 439,
+        "first_date": "2023-10-12",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 1.94
+      },
+      {
+        "_sym": "BGWT",
+        "observations": 439,
+        "first_date": "2023-10-12",
+        "last_date": "2025-09-18",
+        "zero_volume_days": 0,
+        "span_years": 1.94
+      }
+    ]
+  },
+  "data_quality_warnings": [
+    "Detected 15,715 OHLC relationship violations (e.g., high < open: 8,034, low > open: 7,586).",
+    "Detected non-positive prices (open<=0: 20, close<=0: 1).",
+    "Precomputed raw_rsi_14 is non-null on the VERY FIRST trading day for 100 companies, indicating backward-fill or non-causal calculation. Raw indicator columns MUST NOT be trusted for ML; all technical indicators will be recomputed strictly causally from OHLCV.",
+    "Detected 288 daily returns exceeding +/-15% (positive: 10, negative: 278). Because NEPSE has a +/-10% daily circuit limit, large negative jumps strongly indicate unadjusted corporate actions (bonus shares, right shares, cash dividends) rather than pure market moves.",
+    "Heterogeneous company coverage: observations per stock range from 37 to 3136."
+  ]
+}
